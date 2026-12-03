@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+__pycache__/
+.venv/
+data/
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.webm
+.DS_Store

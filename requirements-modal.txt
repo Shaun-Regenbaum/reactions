@@ -1,0 +1,2 @@
+# Local CLI only. GPU dependencies are pinned in modal_jobs/transcribe.py.
+modal>=1.0,<2.0
